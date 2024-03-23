@@ -12,7 +12,7 @@
  order by (tag_value);
 
 
-# 学历标签
+# 性别标签
 INSERT INTO tag_users
 SELECT
    'sex' AS tag_code,
