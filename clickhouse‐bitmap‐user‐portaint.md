@@ -24,3 +24,8 @@ WHERE
    base_gendermerge = 'F'
 GROUP BY base_gendermerge
 `
+
+产品功能-指标创建时至少2个以上标签因子的组合，严格避免单指标类标签，原因：单指标标签存储成本很高，因子少就存储bit量相对偏大。
+![image](https://github.com/davidvon/documents/assets/3729111/9bd7ccf9-1922-4bb4-91e3-9fa5d398f59f)
+
+
