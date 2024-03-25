@@ -29,3 +29,5 @@ GROUP BY base_gendermerge
 ![image](https://github.com/davidvon/documents/assets/3729111/9bd7ccf9-1922-4bb4-91e3-9fa5d398f59f)
 
 
+https://maimai.cn/article/detail?fid=1666603389&efid=FJ9ko6oJOUycWo_q5WdZDg
+
