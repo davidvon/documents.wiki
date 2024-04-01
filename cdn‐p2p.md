@@ -16,6 +16,16 @@
 # cdn_p2p::Go
 * https://github.com/FoxNick/P2PHLSave
 
+# 使用 webtorrent.js 脚本让 mpv 实现边下边播
+* https://www.bilibili.com/read/cv24378620/
+* https://www.nxrte.com/jishu/webrtc/31077.html
+
+
+
+
+
+
+
 
 
 
