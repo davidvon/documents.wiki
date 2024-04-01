@@ -21,8 +21,9 @@
 * https://www.nxrte.com/jishu/webrtc/31077.html
 
 # WebRTC
+![image](https://github.com/davidvon/documents/assets/3729111/e1459522-835a-4648-a966-c06ce0ee49ac)
 [WebRTC概念介绍](https://www.cnblogs.com/rustfisher/p/15528327.html)
-
+https://developer.baidu.com/article/details/3096630
 
 
 
