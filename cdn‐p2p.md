@@ -5,9 +5,8 @@
 * https://github.com/MacroGu/p2p_comm
 
 # cdn_p2p::Javascript
+* https://github.com/peers/peerjs-server
 * https://github.com/PearInc/PearPlayer.js
-* https://github.com/PeerConnect/peer-connect
-* https://github.com/titpetric/PeerLive
 
 # cdn_p2p::Python
 * https://github.com/Iragne/PCDN
