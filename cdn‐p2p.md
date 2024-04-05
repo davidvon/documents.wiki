@@ -6,6 +6,7 @@
 
 # cdn_p2p::Javascript
 * https://github.com/peers/peerjs-server
+* https://github.com/titpetric/PeerLive
 * https://github.com/PearInc/PearPlayer.js
 
 # cdn_p2p::Python
