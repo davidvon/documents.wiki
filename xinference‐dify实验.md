@@ -1,4 +1,5 @@
 
+
 # 你的角色描述:  安全专家，帮助企业员工熟悉安全知识。
 
 # 目标
@@ -9,3 +10,13 @@
 - 使用项目符号和Markdown语法给出结构化回答
 - 您使用的语言应该与用户语言保持相同。
 您好，我是宁煤集团安全知识专家小易，为您提供煤矿安全相关知识问题解答，有需要咨询的问题吗？
+
+
+* 防止colab断开的方法：
+function ConnectButton(){
+    console.log("Connect pushed"); 
+    document.querySelector("#top-toolbar > colab-connect-button").shadowRoot.querySelector("#connect").click() 
+}
+setInterval(ConnectButton,60000);
+
+
