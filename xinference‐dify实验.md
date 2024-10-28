@@ -25,3 +25,18 @@
 * docker运行 xinference
 > <code>docker run   --name xinference   -e XINFERENCE_MODEL_SRC=modelscope   -v /home/AI/models/.xinference:/root/.xinference   -v /home/AI/models/.cache/huggingface:/root/.cache/huggingface   -v /home/AI/models/.cache/modelscope:/root/.cache/modelscope   -p 9997:9997   xprobe/xinference:v0.16.1-cpu   xinference-local -H 0.0.0.0   --log-level debug </code>
 
+
+> * docker pull swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/langgenius/dify-api:0.10.1
+> * docker tag  swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/langgenius/dify-api:0.10.1  docker.io/langgenius/dify-api:0.10.1
+> * docker pull swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/langgenius/dify-web:0.10.1
+> * docker tag  swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/langgenius/dify-web:0.10.1  docker.io/langgenius/dify-web:0.10.1
+> * docker pull swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/langgenius/dify-sandbox:0.2.10
+> * docker tag  swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/langgenius/dify-sandbox:0.2.10  docker.io/langgenius/dify-sandbox:0.2.10
+> * docker pull swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/semitechnologies/weaviate:1.19.0
+> * docker tag  swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/semitechnologies/weaviate:1.19.0  docker.io/semitechnologies/weaviate:1.19.0
+> * docker pull swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/postgres:15-alpine
+> * docker pull swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/redis:6-alpine
+> * docker pull swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/ubuntu/squid:latest
+> * docker tag swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/postgres:15-alpine docker.io/postgres:15-alpine
+> * docker tag swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/redis:6-alpine docker.io/redis:6-alpine
+> * docker tag swr.cn-north-4.myhuaweicloud.com/ddn-k8s/docker.io/ubuntu/squid:latest docker.io/ubuntu/squid:latest
