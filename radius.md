@@ -1,0 +1,1 @@
+https://community.opentext.com/img/oes/w/tips/9928/ntradping-1-5-radius-test-utility
