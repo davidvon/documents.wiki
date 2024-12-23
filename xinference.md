@@ -84,3 +84,15 @@ curl -X 'POST' \
     "input": "在面对挑战时，他展现了非凡的<strong>勇气</strong>与<strong>智慧</strong>。",
     "voice": "中文男"
   }'
+
+
+
+
+from xinference_client import RESTfulClient as Client
+client = Client("http://127.0.0.1:9997")
+model = client.get_model("qwen2.5-instruct")
+response = model.chat(
+  messages=[{"role": "system","content": "You are a helpful assistant."},{"role": "user","content": "介绍下江苏溧阳这个城市"}],  generate_config={"max_tokens": 1024, "stream": True}
+)
+for chunk in response:
+    print(chunk)
