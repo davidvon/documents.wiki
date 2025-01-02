@@ -1,3 +1,19 @@
+-----------------------ENV--------------------------
+conda create -n xinference python=3.11.7
+conda activate xinference
+conda install pytorch torchvision torchaudio pytorch-cuda=12.1 -c pytorch -c nvidia
+conda install -c conda-forge pynini=2.1.5
+conda install -c conda-forge ffmpeg=6
+pip install "xinference[all]"
+pip install matplotlib
+pip install --upgrade Pillow
+xinference-local --host 127.0.0.1 --port 9997
+xinference launch --model-name CosyVoice-300M-SFT --model-type audio --gpu-idx 0
+xinference launch --model-name SenseVoiceSmall --model-type audio --gpu-idx 0
+-------------------------------------------------
+
+
+
 docker run -d   --name xinference   -e XINFERENCE_MODEL_SRC=modelscope   -v /home/AI/models/.xinference:/root/.xinference   -v /home/AI/models/.cache/huggingface:/root/.cache/huggingface   -v /home/AI/models/.cache/modelscope:/root/.cache/modelscope   -p 9997:9997   xprobe/xinference:v0.16.1-cpu   xinference-local -H 0.0.0.0   --log-level debug 
 
 
