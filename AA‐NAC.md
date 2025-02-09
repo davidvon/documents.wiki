@@ -8,3 +8,5 @@ https://support.huawei.com/enterprise/zh/doc/EDOC1000178159/35071f9a#dc_fd_aaa_0
 
 
 [radius-example.pcapng.gz](https://github.com/user-attachments/files/17967682/radius-example.pcapng.gz)
+
+https://w1.fi/releases/
